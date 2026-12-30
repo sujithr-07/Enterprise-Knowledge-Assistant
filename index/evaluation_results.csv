@@ -1,0 +1,5 @@
+configuration,hit_at_5,latency
+Vector only,0.2,0.02830833001062274
+BM25 only,0.1,0.003736729989759624
+Hybrid,0.2,0.039910499996040016
+Hybrid + Reranker,0.1,7.9049484699964525
